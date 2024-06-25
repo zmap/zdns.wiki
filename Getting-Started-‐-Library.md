@@ -1,10 +1,10 @@
 # Getting Started with ZDNS - Library
 
 ## Resources
-- [README](./README.md) for more info on installation and the intent of this tool
-- [Getting Started - Library](https://github.com/zmap/zdns/wiki/Getting-Started-%E2%80%90-Library) Getting Started with the ZDNS library
-- [Getting Started - CLI](https://github.com/zmap/zdns/wiki/Getting-Started-%E2%80%90-CLI) - this page
-- `--help` flag for more info on all available flags and options for the CLI
+- [README.md](./README.md) for more info on installation and the intent of this tool
+- [Getting Started - Library](https://github.com/zmap/zdns/wiki/Getting-Started-%E2%80%90-Library)
+- [Getting Started - CLI](https://github.com/zmap/zdns/wiki/Getting-Started-%E2%80%90-CLI)
+- `./zdns --help` flag for more info on all available flags and options for the CLI
 
 If after consulting this documentation you still have questions, please feel free to open an issue on the GitHub repo so we can update this community resource!
 
