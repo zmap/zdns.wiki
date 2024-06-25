@@ -50,5 +50,5 @@ after creating a Resolver object. If you need to change the configuration post-`
 A pattern we follow in the CLI is to create a worker pool of goroutines, each with their own Resolver object, and a shared Blacklist and Cache between them.
 An input channel is used to pass the domain names to the worker pool, and an output channel is used to pass the results back to the main goroutine.
 
-An example of a simple multi-threaded use-case with a worker pool and shared cache can be found in `examples/multi_threaded_lookup/multi_threaded.go`.
+An example of a simple multi-threaded use-case with a worker pool and shared cache can be found in `examples/multi_threaded_lookup/multi_threaded.go` [here](https://github.com/zmap/zdns/blob/main/examples/multi_thread_lookup/multi_threaded.go).
 For a more complex example, see the `Run` function in `src/cli/worker_manager.go`
