@@ -13,7 +13,7 @@ All options available in the CLI are available in the library. This approach giv
 full control of the threading behavior, and the ability to customize ZDNS to their needs.
 
 ## Basic Usage
-Here, we'll be looking at the simple lookup example in `examples/simple_lookup/simple.go`
+Here, we'll be looking at the simple lookup [example](https://github.com/zmap/zdns/blob/main/examples/single_lookup/simple.go) in `examples/simple_lookup/simple.go`
 
 At a high-level, using the library follows the following steps:
 
@@ -34,7 +34,7 @@ The `Resolver` object can perform two types of lookups: External and Iterative.
   - Iterative lookups are slower than external lookups, but ZDNS does implement an LRU caching mechanism to cache the most common domain name -> IPs to speed up this process.
   - Iterative lookups are useful for when you want to see the entire resolution process, or if you want to see the entire chain of responses from the root servers to the final authoritative server.
 
-Please see the `examples/simple_lookup/simple.go` for an example.
+Please see the `examples/simple_lookup/simple.go` for an [example](https://github.com/zmap/zdns/blob/main/examples/single_lookup/simple.go).
 
 
 ## Multi-Threaded Usage
