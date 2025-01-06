@@ -17,11 +17,13 @@ zdns A google.com yahoo.com
 For querying large sets of names, ZDNS can also read names from `StdIn`. Names must be new-line delimited, one name per line.
 
 Using `echo`:
+
 ```zsh
 echo "google.com\nyahoo.com" | zdns A
 ```
 
 Using `cat` to read 1+ files of names:
+
 ```zsh
 $ cat list1.txt 
 google.com
@@ -91,11 +93,13 @@ INFO[0000] none of the default local addresses could connect to name server 198.
 `--status-updates-file=` redirects the status updates to the file specified instead of the default, `stderr`.
 
 Example:
+
 ```zsh
 zdns A google.com --status-updates-file=status.out
 ```
 
 #### `log-file=`
+
 `--log-file=` redirects the event-based logs to the file specified instead of the default, `stderr`.
 
 Example:
