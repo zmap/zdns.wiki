@@ -195,6 +195,8 @@ Taking `google.com` as our example, `zdns` will query each root server for `goog
 After recording the response of each root server, `zdns` will then query each `.com` server for `google.com`, hopefully getting all authoritative `google.com` nameservers.
 Querying these should provide authoritative responses for the query and the process will end.
 
+<img width="702" alt="all-nameservers" src="https://github.com/user-attachments/assets/4d059518-234a-45b4-8f9e-d77c26e417d3" />
+
 For example:
 
 ```zsh
