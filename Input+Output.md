@@ -22,7 +22,7 @@ Using `echo`:
 echo "google.com\nyahoo.com" | zdns A
 ```
 
-Using `cat` to read 1+ files of names:
+Using `cat` to read 1+ files consisting of newline-delimited names:
 
 ```zsh
 $ cat list1.txt 
