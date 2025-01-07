@@ -9,7 +9,7 @@ However, `zdns` is designed to efficiently handle large numbers of DNS queries i
 Several features to improve the performance of large volumes of DNS queries are:
 
 - Shared Cache - each thread shares an LRU cache to store the most common domain name -> IP mappings. This greatly speeds up iterative lookups.
-- UDP socket re-use - `dig` and friends will open new socket for each query. ZDNS re-uses the same socket for multiple queries, reducing overhead.
+- UDP socket re-use - `dig` and friends will open new socket for each query. ZDNS re-uses the same socket for multiple queries, reducing networking overhead.
 - Efficient Multi-threading + Parallelism - ZDNS is designed to be multi-threaded by default leveraging light-weight goroutines.
 
 ## Installing
