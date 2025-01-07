@@ -2,9 +2,9 @@
 
 ## Introduction
 
-A common question is "Why use ZDNS over `dig` or `nslookup`?" For one-off queries, these tools or the DNS lookup functionality in your language of choice are more than sufficient.
+A common question is "Why use`zdns` over `dig` or `nslookup`?" For one-off queries, these tools or the DNS lookup functionality in your language of choice are more than sufficient.
 
-However, ZDNS is designed to efficiently handle large numbers of DNS queries in parallel as well as support more complex DNS queries like `--all-nameservers` that aren't supported with `dig`.
+However, `zdns` is designed to efficiently handle large numbers of DNS queries in parallel as well as support more complex DNS queries like `--all-nameservers` that aren't supported with `dig`.
 
 Several features to improve the performance of large volumes of DNS queries are:
 
