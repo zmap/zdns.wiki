@@ -98,7 +98,7 @@ Example:
 zdns A google.com --status-updates-file=status.out
 ```
 
-#### `log-file=`
+#### `--log-file=`
 
 `--log-file=` redirects the event-based logs to the file specified instead of the default, `stderr`.
 
