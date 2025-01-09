@@ -362,8 +362,8 @@ zdns A google.com --all-nameservers --iterative | jq
 
 ### `--all-nameservers` without `--iterative`
 
-Without the `--iterative` flag, `zdns` queries all external resolvers either passed in thru `--name-servers` or picked up from `/etc/resol
-v.conf`.
+Without the `--iterative` flag, `zdns` queries all external resolvers either passed in thru `--name-servers` or picked up from `/etc/resolv.conf`.
+
 <img width="186" alt="Pasted image 20250109111949" src="https://github.com/user-attachments/assets/155a6a53-8c03-446a-9723-f929917c7dcd" />
 
 
