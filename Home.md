@@ -269,7 +269,9 @@ If a nameserver is provided to `zdns` after the name (comma-delimited), this wil
 `zdns` can perform it's own iterative name resolution which can be faster than relying on external recursive resolvers that can rate-limit you.
 
 `zdns` will start at the root servers, choose a random one to query, and iteratively work through all layers of the DNS tree.
-![[Pasted image 20250109104616.png]]
+
+<img width="593" alt="Pasted image 20250109104616" src="https://github.com/user-attachments/assets/d2f11de1-3661-4a68-9ede-f1a7c5a92b2e" />
+
 
 `zdns` will cache the `.com` nameservers so subsequent lookups for `X.com` can skip querying the root nameservers (which will simply refer to `.com` NSes).
 
@@ -347,7 +349,8 @@ The behavior of `--all-nameservers` differs depending on whether `zdns` is opera
 
 ### `--iterative --all-nameservers`
 With both `--iterative --all-nameservers` flags, `zdns` exposes what each nameserver in a name's lookup chain has. Where `--iterative` alone explores a single path thru the tree, `--iterative --all-nameservers` queries *all* of the nameservers.
-![[Pasted image 20250109110430.png]]
+
+<img width="664" alt="Pasted image 20250109110430" src="https://github.com/user-attachments/assets/6b93da23-47a8-4664-aa9d-db7a8d0ae619" />
 
 Internally, it does this by querying all nameservers in a layer, building a de-duplicated list of nameservers in the subsequent layer, then querying those. In this way, `zdns` stores what each nameserver has for a name, but doesn't query a nameserver more than once.
 
@@ -356,11 +359,13 @@ zdns A google.com --all-nameservers --iterative | jq
 ```
 > [!NOTE]
 > `--all-nameservers --iterative` will output the response for every server in a name's lookup chain to the root, 7.2 KB for `google.com`.
+
 ### `--all-nameservers` without `--iterative`
 
-Without the `--iterative` flag, `zdns` queries all external resolvers either passed in thru `--name-servers` or picked up from `/etc/resolv.conf`.
+Without the `--iterative` flag, `zdns` queries all external resolvers either passed in thru `--name-servers` or picked up from `/etc/resol
+v.conf`.
+<img width="186" alt="Pasted image 20250109111949" src="https://github.com/user-attachments/assets/155a6a53-8c03-446a-9723-f929917c7dcd" />
 
-![[Pasted image 20250109111949.png]]
 
 ```zsh
 zdns A google.com --all-nameservers --name-servers=1.1.1.1,8.8.8.8,1.0.0.1,8.8.4.4
