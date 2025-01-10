@@ -1,6 +1,3 @@
-
-# Use Cases
-
 ## Specific Nameserver Per Name
 
 You may want to lookup a specific name using a specific nameserver. For example:
