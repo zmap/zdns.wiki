@@ -18,7 +18,7 @@ yahoo.com, 8.8.8.8:53
 ```
 If a nameserver is provided to `zdns` after the name (comma-delimited), this will take precedence over `--name-servers` or `/etc/resolv.conf`.
 
-## Iterative Resolution
+## Local Recursion
 `zdns` can perform it's own iterative name resolution which can be faster than relying on external recursive resolvers that can rate-limit you.
 
 `zdns` will start at the root servers, choose a random one to query, and iteratively work through all layers of the DNS tree.
